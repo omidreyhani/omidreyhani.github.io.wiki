@@ -16,3 +16,6 @@ To clear the second hurdle [UserProcessorTime](https://msdn.microsoft.com/en-us/
 
 Process.GetCurrentProcess().Threads[0].UserProcessorTime.Subtract(startingTime);
 
+It only give correct result when the program is compiled in the release mode. 
+
+StopWatch is specifically build for timing. 
