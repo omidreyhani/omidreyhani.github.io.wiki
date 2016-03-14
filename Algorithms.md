@@ -12,7 +12,7 @@ How to clear the hurdle of garbage collection using following statements:
 1. GC.Collect();
 2. GC.WaitForPendingFinalizers();
  
-To clear the second hurdle UserProcessorTime is employed.
+To clear the second hurdle [UserProcessorTime](https://msdn.microsoft.com/en-us/library/system.diagnostics.process.userprocessortime(v=vs.110).aspx) is employed.
 
 Process.GetCurrentProcess().Threads[0].UserProcessorTime.Subtract(startingTime);
 
