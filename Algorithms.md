@@ -12,5 +12,7 @@ How to clear the hurdle of garbage collection using following statements:
 1. GC.Collect();
 2. GC.WaitForPendingFinalizers();
  
-
+Process.GetCurrentProcess().Threads[0].
+UserProcessorTime.
+Subtract(startingTime);
 
