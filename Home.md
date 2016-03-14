@@ -1,3 +1,3 @@
-## Welcome to my github page.
+## Personal notes
 
 [Algorithms](algorithms) 
