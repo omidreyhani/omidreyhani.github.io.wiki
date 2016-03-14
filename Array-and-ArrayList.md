@@ -2,7 +2,7 @@ ArrayList can grow dynamically larger as more space is needed.
 
 |Array | ArrayList |
 |------|-----------|
-| index based collection | index based collection|
+| indexed collection| indexed collection|
 | faster | slower|
 |multi dimension | one dimension|
 |homogeneous| heterogeneous  |
