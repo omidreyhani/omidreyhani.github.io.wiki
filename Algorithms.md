@@ -7,9 +7,9 @@ Following items affects timing in .Net Environment:
 1. The time used by all other processes will be added to this time
 2. Garbage collection
 
-
-GC.Collect();
-GC.WaitForPendingFinalizers();
+How to clear the hurdle of garbage collection using following statements:
+1. GC.Collect();
+2. GC.WaitForPendingFinalizers();
  
 
 
