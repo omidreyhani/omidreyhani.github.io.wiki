@@ -1,4 +1,4 @@
-# Oversimplified timing test using TimeSpan and DateTime classes in C#
+# Oversimplified timing test using TimeSpan and DateTime classes in C#.
 
 To time a subroutine we need a variable that is assigned system time as the subroutine is called.
 
