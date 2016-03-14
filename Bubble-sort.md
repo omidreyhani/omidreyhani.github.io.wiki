@@ -10,7 +10,9 @@
 |                | an specific value   | moves from          |   the beginning         | to the middle of the list | 
 |                |                     |                     | just past the middle of | to the beginning |
 
+<div id="tree"></div>
 
+<script src="//cdnjs.cloudflare.com/ajax/libs/d3/3.4.11/d3.min.js"></script>
 <script>
 var data =  {
  "name": "flare",
@@ -39,7 +41,7 @@ var data =  {
 };
 
 var radius = window.innerHeight;
-var chart = d3.select('body').append('svg')
+var chart = d3.select('#tree').append('svg')
   .attr({
     width: window.innerWidth,
     height: window.innerHeight,
