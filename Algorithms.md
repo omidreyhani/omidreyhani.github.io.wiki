@@ -8,6 +8,7 @@ Following items affects timing in .Net Environment:
 2. Garbage collection
 
 How to clear the hurdle of garbage collection using following statements:
+
 1. GC.Collect();
 2. GC.WaitForPendingFinalizers();
  
