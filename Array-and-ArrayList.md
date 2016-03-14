@@ -1,5 +1,13 @@
 ArrayList can grow dynamically larger as more space is needed.
 
+|Array | ArrayList |
+|------|-----------|
+| index based collection | index based collection|
+| faster | slower|
+|multi dimension | one dimension|
+|homogeneous| heterogeneous  |
+|Fixed Size| Grows dynamically |
+
 They are indexed collection of data.
 
 GetUpperBound gets very useful when an array is created with specified lower bound. 
