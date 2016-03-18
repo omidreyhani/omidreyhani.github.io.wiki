@@ -2,12 +2,12 @@ ArrayList can grow dynamically larger as more space is needed.
 
 |Array | ArrayList |
 |------|-----------|
-|Different namespace| Different namespace|
+|different namespace| different namespace|
 | indexed collection| indexed collection|
 | faster | slower|
 |multidimensional  | single dimensional|
 |homogeneous| heterogeneous  |
-|Fixed Size| Grows dynamically |
+|fixed Size| grows dynamically |
 
 They are indexed collection of data.
 
