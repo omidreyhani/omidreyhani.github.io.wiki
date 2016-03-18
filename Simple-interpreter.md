@@ -3,5 +3,5 @@
 ###Background
 [Compiler](https://en.wikipedia.org/wiki/Compiler) a program which transforms a source code written in one language to another.  
 [Interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) a program that execute scripts without compiling into a assembly code.  
-[transpiler](https://en.wikipedia.org/wiki/Interpreter_(computing)) translates between high level languages.  
-[decompiler](https://en.wikipedia.org/wiki/Interpreter_(computing)) translates from low level languages to high level languages.  
+[Transpiler](https://en.wikipedia.org/wiki/Interpreter_(computing)) translates between high level languages.  
+[Decompiler](https://en.wikipedia.org/wiki/Interpreter_(computing)) translates from low level languages to high level languages.  
