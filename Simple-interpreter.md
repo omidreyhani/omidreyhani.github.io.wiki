@@ -5,4 +5,4 @@
 [Interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) a program that execute scripts without compiling into a assembly code.  
 [Transpiler](https://en.wikipedia.org/wiki/Source-to-source_compiler) translates between high level languages.  
 [Decompiler](https://en.wikipedia.org/wiki/Interpreter_(computing)) translates from low level languages to high level languages.  
-[Compiler-compiler](https://en.wikipedia.org/wiki/Compiler-compiler) Creates a parser or interpreter or compiler
+[Compiler-compiler](https://en.wikipedia.org/wiki/Compiler-compiler) creates a parser or interpreter or compiler
