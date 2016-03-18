@@ -11,4 +11,4 @@
 
 ### [The lexer](http://codepen.io/omidreyhani/pen/YqNdYN)
 
-The precedence operator parser (is a (bottom up parsing)[https://en.wikipedia.org/wiki/Bottom-up_parsing]) which backtrack or shift reduce the input compare to Top down that the overall structure is guessed beforehand.
+The precedence operator parser (is a [bottom up parsing](https://en.wikipedia.org/wiki/Bottom-up_parsing)) which backtrack or shift reduce the input compare to Top down that the overall structure is guessed beforehand.
