@@ -6,4 +6,5 @@
 [Transpiler](https://en.wikipedia.org/wiki/Source-to-source_compiler) translates between high level languages.  
 [Decompiler](https://en.wikipedia.org/wiki/Interpreter_(computing)) translates from low level languages to high level languages.  
 [Compiler-compiler](https://en.wikipedia.org/wiki/Compiler-compiler) creates a parser or interpreter or compiler.  
-[Lexer]() converts a sequence of characters into a sequence of tokens (strings with identified meaning) 
+[Lexer](https://en.wikipedia.org/wiki/Lexical_analysis) converts a sequence of characters into a sequence of tokens (strings with identified meaning)  
+[Parser](https://en.wikipedia.org/wiki/Parsing#Computer_languages) takes input data and build a data structer    
