@@ -8,3 +8,6 @@
 [Compiler-compiler](https://en.wikipedia.org/wiki/Compiler-compiler) creates a parser or interpreter or compiler.  
 [Lexer](https://en.wikipedia.org/wiki/Lexical_analysis) converts a sequence of characters into a sequence of tokens (strings with "identified" meaning)  
 [Parser](https://en.wikipedia.org/wiki/Parsing#Computer_languages) takes input data and build a data structer    
+
+### [The lexer](http://codepen.io/omidreyhani/pen/YqNdYN)
+
